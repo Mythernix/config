@@ -1,0 +1,70 @@
+[
+  {
+    "biomeName": "terralith:alpine_highlands",
+    "chance": 3
+  },
+  {
+    "biomeName": "terralith:lush_valley",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:bryce_canyon",
+    "chance": 3
+  },
+  {
+    "biomeName": "terralith:rocky_shrublands",
+    "chance": 3
+  },
+  {
+    "biomeName": "terralith:wintry_forest",
+    "chance": 10
+  },
+  {
+    "biomeName": "terralith:skylands_winter",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:snowy_shield",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:moonlight_valley",
+    "chance": 3
+  },
+  {
+    "biomeName": "terralith:alpine_grove",
+    "chance": 3
+  },
+  {
+    "biomeName": "terralith:highlands",
+    "chance": 2
+  },
+  {
+    "biomeName": "terralith:wintry_lowlands",
+    "chance": 10
+  },
+  {
+    "biomeName": "terralith:moonlight_grove",
+    "chance": 3
+  },
+  {
+    "biomeName": "terralith:shield",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:siberian_taiga",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:forested_highlands",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:yellowstone",
+    "chance": 5
+  },
+  {
+    "biomeName": "terralith:cold_shrublands",
+    "chance": 3
+  }
+]

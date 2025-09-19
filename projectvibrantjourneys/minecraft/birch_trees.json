@@ -1,0 +1,26 @@
+[
+  {
+    "biomeName": "minecraft:old_growth_birch_forest",
+    "chance": 10
+  },
+  {
+    "biomeName": "minecraft:forest",
+    "chance": 3
+  },
+  {
+    "biomeName": "minecraft:dark_forest",
+    "chance": 1
+  },
+  {
+    "biomeName": "minecraft:flower_forest",
+    "chance": 10
+  },
+  {
+    "biomeName": "minecraft:birch_forest",
+    "chance": 10
+  },
+  {
+    "biomeName": "minecraft:meadow",
+    "chance": 3
+  }
+]

@@ -1,0 +1,11 @@
+disableLootManagerReloading = false
+hiddenTabs = []
+#Range: 1 ~ 4
+itemsPerRow = 4
+enchantsBlacklist = []
+showDevData = false
+dimensionsBlacklist = []
+diyData = true
+#Range: 1 ~ 4
+itemsPerColumn = 4
+

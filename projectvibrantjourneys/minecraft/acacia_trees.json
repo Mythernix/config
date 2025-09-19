@@ -1,0 +1,14 @@
+[
+  {
+    "biomeName": "minecraft:savanna_plateau",
+    "chance": 10
+  },
+  {
+    "biomeName": "minecraft:windswept_savanna",
+    "chance": 10
+  },
+  {
+    "biomeName": "minecraft:savanna",
+    "chance": 10
+  }
+]

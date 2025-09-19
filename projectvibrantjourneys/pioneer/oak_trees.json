@@ -1,0 +1,26 @@
+[
+  {
+    "biomeName": "pioneer:overgrown_spires",
+    "chance": 5
+  },
+  {
+    "biomeName": "pioneer:flooded_forest",
+    "chance": 10
+  },
+  {
+    "biomeName": "pioneer:verdant_sands",
+    "chance": 3
+  },
+  {
+    "biomeName": "pioneer:pine_meadows",
+    "chance": 5
+  },
+  {
+    "biomeName": "pioneer:aspen_grove",
+    "chance": 5
+  },
+  {
+    "biomeName": "pioneer:windswept_cliffs",
+    "chance": 3
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "biomeName": "minecraft:sparse_jungle",
+    "chance": 15
+  },
+  {
+    "biomeName": "minecraft:bamboo_jungle",
+    "chance": 10
+  },
+  {
+    "biomeName": "minecraft:jungle",
+    "chance": 10
+  }
+]
